@@ -11,8 +11,8 @@ Both these approaches should start a SWISH server, so now you can open your favo
 
 SWISH examples and help are available through its interface.
 
-### Using `SWISH` on the lab machines ###
-You can also use SWISH on your own machine. For that you need later than 7.3.0 version of SWI-Prolog and the latest edition of [SWISH from GitHub](https://github.com/swi-prolog/swish). Please follow installation instruction from the [repository `readme`](https://github.com/swi-prolog/swish#installation) file.
+### Using `SWISH` on your own computer ###
+You can also use SWISH on your own machine. For that you need version 7.3.0 or later of SWI-Prolog and the latest edition of [SWISH from GitHub](https://github.com/swi-prolog/swish). Please follow installation instruction from the [repository `readme`](https://github.com/swi-prolog/swish#installation) file.
 
 ## Using the course examples ##
-If you want to use external code with SWISH the easiest way is to put it in the `examples` directory located in the SWISH root. You can then access them at `http://localhost:3050/example/name_of_file.pl`.
+If you want to use external code with SWISH the easiest way is to put it in the `examples` directory located in the SWISH root (e.g. `/opt/swish`). You can then access them at `http://localhost:3050/example/name_of_file.pl`.
