@@ -44,12 +44,3 @@ See [this page](https://github.com/COMS30106/prolog_intro/wiki/Tracer-and-debugg
 
 ### `?-trace.` and `?-notrace.` ###
 See [this page](https://github.com/COMS30106/prolog_intro/wiki/Tracer-and-debugger) for details.
-
-## Using `SWISH` environment ##
-Another way of executing Prolog code is to create a SWISH notebook ([read more](https://github.com/SWI-Prolog/swish)), which is equivalent to Jupyter environment in Python.  
-To run it, first go to `cd /opt/swish/` and then run `swipl run.pl`. This should start a SWISH server, so now you can open your favourite web browser and go to [`http://localhost:3050/`](http://localhost:3050/).
-
-SWISH examples and help are available through its interface.
-
-## Using swipl on your own computer ##
-**Important:** Please note that your **assignments must work on the lab machines** even if you develop them on your own computer. SWI-Prolog is highly portable between platforms provided that you do not use platform-specific features (e.g. such as calling MS Windows API). None of the assignments require the use of platform-specific features.
