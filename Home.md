@@ -1,4 +1,4 @@
-Here you can find all the material necessary to get started with `SWI Prolog`. Have a look at the menu on the right to see variety of topics covered in this Prolog introduction.
+Here you can find all the material necessary to get started with `SWI Prolog`. Have a look at the menu on the right to see a variety of topics covered in this Prolog introduction.
 
 The code distributed with the [Simply Logical](http://simply-logical.space) book can be found [here](https://github.com/COMS30106/simply-logical_programs). The following Prolog scripts are available:
 * [chapter1.pl](https://raw.githubusercontent.com/COMS30106/simply-logical_programs/master/chapter1.pl)
