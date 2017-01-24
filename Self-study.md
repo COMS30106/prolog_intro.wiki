@@ -1,12 +1,12 @@
 # Prolog exercises for self-study #
 Below are some exercises designed to help you get up to scratch with Prolog. These exercises are for self-study, you won't get any marks for them. You are encouraged to work through them as soon as possible, to make the most out of the lectures. For those already familiar with Prolog, they should give you an idea of the basic level of Prolog programming required. Advanced programming techniques will be covered in the lectures. (NB. It would be trivial to look up the answers on the web or in a Prolog textbook, but this would entirely miss the point. A 3d year/4th year/MSc CS student should be able to work out the answers for themselves.)  
 
-Before you start, make sure you have read the [Getting started with SWI-Prolog](1_getting_started.md?raw=true) web page.
+Before you start, make sure you have read the [Getting started with SWI-Prolog](https://github.com/COMS30106/prolog_intro/wiki/Getting-started) web page.
 
 ------------------------------------------------------------------------
 
 ## Movie Database Queries ##
-Download the [movies.pl](movies.pl) file and open it in SWI-Prolog using the **consult/1** predicate. This file defines a database of facts of the following format (NB. Anything following '%' is treated as a comment in Prolog):
+Download the [movies.pl](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/movies.pl) file and open it in SWI-Prolog using the **consult/1** predicate. This file defines a database of facts of the following format (NB. Anything following '%' is treated as a comment in Prolog):
 
     % movie(M,Y) <- movie M came out in year Y
     movie(american_beauty, 1999).
