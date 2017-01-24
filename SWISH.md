@@ -5,7 +5,7 @@
 Another way of executing Prolog code is to create a SWISH notebook ([read more](https://github.com/SWI-Prolog/swish)), which is equivalent to Jupyter environment in Python.
 
 ### Running `SWISH` on the lab machines ###
-To run `SWISH` on the lab machines you can execute `swish` command.  
+To run `SWISH` on the lab machines you can execute the `swish` command.  
 Alternatively, you can first go to `cd /opt/swish/` and then run `swipl run.pl`.  
 Both these approaches should start a SWISH server, so now you can open your favourite web browser and go to [`http://localhost:3050/`](http://localhost:3050/).
 
