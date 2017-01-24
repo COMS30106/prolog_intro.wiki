@@ -44,3 +44,6 @@ See [this page](https://github.com/COMS30106/prolog_intro/wiki/Tracer-and-debugg
 
 ### `?-trace.` and `?-notrace.` ###
 See [this page](https://github.com/COMS30106/prolog_intro/wiki/Tracer-and-debugger) for details.
+
+## Using swipl on your own computer ##
+**Important:** Please note that your **assignments must work on the lab machines** even if you develop them on your own computer. SWI-Prolog is highly portable between platforms provided that you do not use platform-specific features (e.g. such as calling MS Windows API). None of the assignments require the use of platform-specific features.
