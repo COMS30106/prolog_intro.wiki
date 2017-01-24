@@ -1,6 +1,6 @@
-2. [Prolog introduction](https://github.com/COMS30106/prolog_intro/wiki)
+2. [Home](https://github.com/COMS30106/prolog_intro/wiki)
 1. [Getting started](https://github.com/COMS30106/prolog_intro/wiki/Getting-started)
 6. [SWISH](https://github.com/COMS30106/prolog_intro/wiki/SWISH)
 3. [Tracer and debugger](https://github.com/COMS30106/prolog_intro/wiki/Tracer-and-debugger)
 4. [Graphviz](https://github.com/COMS30106/prolog_intro/wiki/Graphviz)
-5. [Self-study](https://github.com/COMS30106/prolog_intro/wiki/Self-study)
+5. [Self-study exercises](https://github.com/COMS30106/prolog_intro/wiki/Self-study)
