@@ -1,5 +1,7 @@
 Here you can find all the material necessary to get started with `SWI Prolog`. Have a look at the menu on the right to see a variety of topics covered in this Prolog introduction.
 
+## Other material
+
 The code distributed with the [Simply Logical](http://simply-logical.space) book can be found [here](https://github.com/COMS30106/simply-logical_programs). The following Prolog scripts are available:
 * [chapter1.pl](https://raw.githubusercontent.com/COMS30106/simply-logical_programs/master/chapter1.pl)
 * [chapter3.pl](https://raw.githubusercontent.com/COMS30106/simply-logical_programs/master/chapter3.pl)
@@ -25,13 +27,13 @@ Demo Prolog files used during the lectures are available [here](https://github.c
 * [wp.pl](https://raw.githubusercontent.com/COMS30106/prolog_scripts/master/wp.pl)
 
 Prolog scripts and SWISH notebooks used in this introduction can be found [here](https://github.com/COMS30106/prolog_intro), these are:
-* pure Prolog
+* SWISH notebooks
+    * [graphviz_intro.swinb](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/graphviz_intro.swinb)
+    * [self_study.swinb](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/self_study.swinb)
+    * [self_study_answers.swinb](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/self_study_answers.swinb)
+* plain Prolog
     * [graphviz.pl](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/graphviz.pl)
     * [graphviz_swish.pl](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/graphviz_swish.pl)
     * [movies.pl](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/movies.pl)
     * [student_of.pl](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/student_of.pl)
     * [self_study_answers.pl](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/self_study_answers.pl)
-* SWISH notebooks
-    * [graphviz_intro.swinb](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/graphviz_intro.swinb)
-    * [self_study.swinb](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/self_study.swinb)
-    * [self_study_answers.swinb](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/self_study_answers.swinb)
