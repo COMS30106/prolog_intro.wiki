@@ -40,10 +40,10 @@ Close the SWI-Prolog shell - without confirmation!
 **pl** shell can also be closed with &lt;Ctrl-d&gt;.
 
 ### `?-debug.` and `?-nodebug.` ###
-See [this page](2_tracer_debugger) for details.
+See [this page](https://github.com/COMS30106/prolog_intro/wiki/Tracer-and-debugger) for details.
 
 ### `?-trace.` and `?-notrace.` ###
-See [this page](2_tracer_debugger) for details.
+See [this page](https://github.com/COMS30106/prolog_intro/wiki/Tracer-and-debugger) for details.
 
 ## Using `SWISH` environment ##
 Another way of executing Prolog code is to create a SWISH notebook ([read more](https://github.com/SWI-Prolog/swish)), which is equivalent to Jupyter environment in Python.  
