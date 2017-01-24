@@ -3,6 +3,12 @@ Below are some exercises designed to help you get up to scratch with Prolog. The
 
 Before you start, make sure you have read the [Getting started with SWI-Prolog](https://github.com/COMS30106/prolog_intro/wiki/Getting-started) web page.
 
+You can either solve this exercise directly in your swipl interpreter or use SWISH. If you decide to use swipl please read the description below. With SWISH run the server first and point your browser to [http://localhost:3050/example/self_study.swinb](http://localhost:3050/example/self_study.swinb).
+
+Answers for this self-study are available in form of:
+* [swipl program](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/self_study_answers.pl) or
+* [SWISH notebook](http://localhost:3050/example/self_study_answers.swinb) (you need to run SWISH server to see this file).
+
 ------------------------------------------------------------------------
 
 ## Movie Database Queries ##
