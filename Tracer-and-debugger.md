@@ -9,7 +9,7 @@ If you only want to debug small part of the code you can set *spy* and *trace* p
 For more help see SWI-Prolog API available [here](http://www.swi-prolog.org/pldoc/man?section=debugger).
 
 ### Tracing ###
-We will follow the computation trace of the query **?-student\_of(S,peter).**, depicted in Figure 3.1 on page 45 of the book. Load the file [**student\_of.pl**](student_of.pl?raw=true).
+We will follow the computation trace of the query **?-student\_of(S,peter).**, depicted in Figure 3.1 on page 45 of the book. Load the file [**student\_of.pl**](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/student_of.pl).
 
     ?- trace.
 
