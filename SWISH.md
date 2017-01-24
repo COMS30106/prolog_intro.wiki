@@ -18,4 +18,4 @@ You can also use SWISH on your own machine. For that you need version 7.3.0 or l
 If you want to use external code with SWISH the easiest way is to put it in the `examples` directory located in the SWISH root (e.g. `/opt/swish`). 
 The additional examples we prepared for COMS30106 are available [here](https://github.com/COMS30106/prolog_intro/archive/master.zip).
 You can then access them at `http://localhost:3050/example/name_of_file.pl`
-(e.g., [http://localhost:3050/example/graphviz_intro.swinb](http://localhost:3050/example/graphviz_intro.swinb)).
+(e.g., `[http://localhost:3050/example/graphviz_intro.swinb](http://localhost:3050/example/graphviz_intro.swinb)`).
