@@ -1,5 +1,6 @@
 # Visualising terms and SLD trees with Graphviz #
 [Graphviz](http://www.graphviz.org/) is a collection of programs for visualising graphs. Here, we conveniently use it for visualising Prolog terms and SLD trees.
+It is probably easier to try this out first with SWISH. In order to do that run SWISH server and point your browser to [http://localhost:3050/example/graphviz_intro.swinb](http://localhost:3050/example/graphviz_intro.swinb).
 
 ## Graphviz from command-line ##
 Download the file [`graphviz.pl`](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/graphviz.pl). This file defines the two main predicates `term/1` and `sld/1`. The query `?-term(Term)`, where `Term` is bound to a Prolog term, will produce a file `term.dot`, which defines a tree in Graphviz format. For example, the query `?-term([a,b,b,a])` produces the following Graphviz input:
@@ -26,16 +27,15 @@ Download the file [`graphviz.pl`](https://raw.githubusercontent.com/COMS30106/pr
     }
 
 The command `dot -T jpg -o term.jpg term.dot` then produces a JPEG file with the following tree:
+
 ![](https://github.com/COMS30106/prolog_intro/raw/master/term.jpg)
 
 See [here](http://www.graphviz.org/content/command-line-invocation) for more information about how to use Graphviz programs from the command line.
 
-Similarly, the query `?-sld Goal`, where `Goal` is bound to a Prolog goal, will produce a file `sld.dot`, which defines a tree in Graphviz format (notice that `sld/1` has been defined as a prefix operator and can thus be used without brackets). For example, the query `?-sld student_of(S,peter)` produces the following tree when run through `dot`:
+Similarly, the query `?-sld(Goal)`, where `Goal` is bound to a Prolog goal, will produce a file `sld.dot`, which defines a tree in Graphviz format. For example, the query `?-sld(student_of(S,peter))` produces the following tree when run through `dot`:
+
 ![](https://github.com/COMS30106/prolog_intro/raw/master/sld.jpg)
 
 Now, try the example queries `?-term2` and `?-sld2` that have been pre-defined in `graphviz.pl`.
 
 The Graphviz binaries can be found in `/usr/local/ml/graphviz/2.6/bin/`. You can add this to your path so that you can easily use the Graphviz commands from the command line.
-
-## Graphviz and SWISH ##
-You can also execute the same code in SWISH. In order to do that run SWISH server and point your browser to [http://localhost:3050/example/graphviz_intro.swinb](http://localhost:3050/example/graphviz_intro.swinb).
