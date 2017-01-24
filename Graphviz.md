@@ -35,3 +35,6 @@ Similarly, the query `?-sld Goal`, where `Goal` is bound to a Prolog goal, will 
 Now, try the example queries `?-term2` and `?-sld2` that have been pre-defined in `graphviz.pl`.
 
 The Graphviz binaries can be found in `/usr/local/ml/graphviz/2.6/bin/`. You can add this to your path so that you can easily use the Graphviz commands from the command line.
+
+# Graphviz and SWISH #
+You can also execute the same code in SWISH. In order to do that run SWISH server and point your browser to [http://localhost:3050/example/graphviz_intro.swinb](http://localhost:3050/example/graphviz_intro.swinb).
