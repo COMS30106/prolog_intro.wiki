@@ -1,6 +1,7 @@
 # Visualising terms and SLD trees with Graphviz #
 [Graphviz](http://www.graphviz.org/) is a collection of programs for visualising graphs. Here, we conveniently use it for visualising Prolog terms and SLD trees.
 
+## Graphviz from command-line ##
 Download the file [`graphviz.pl`](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/graphviz.pl). This file defines the two main predicates `term/1` and `sld/1`. The query `?-term(Term)`, where `Term` is bound to a Prolog term, will produce a file `term.dot`, which defines a tree in Graphviz format. For example, the query `?-term([a,b,b,a])` produces the following Graphviz input:
 
     digraph {
@@ -36,5 +37,5 @@ Now, try the example queries `?-term2` and `?-sld2` that have been pre-defined i
 
 The Graphviz binaries can be found in `/usr/local/ml/graphviz/2.6/bin/`. You can add this to your path so that you can easily use the Graphviz commands from the command line.
 
-# Graphviz and SWISH #
+## Graphviz and SWISH ##
 You can also execute the same code in SWISH. In order to do that run SWISH server and point your browser to [http://localhost:3050/example/graphviz_intro.swinb](http://localhost:3050/example/graphviz_intro.swinb).
