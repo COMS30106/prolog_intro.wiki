@@ -12,7 +12,7 @@ Answers for this self-study are available in form of:
 ------------------------------------------------------------------------
 
 ## Movie Database Queries ##
-Download the [movies.pl](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/movies.pl) file and open it in SWI-Prolog using the **consult/1** predicate. This file defines a database of facts of the following format (NB. Anything following '%' is treated as a comment in Prolog):
+Download the [movies.pl](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/ailp_movies.pl) file and open it in SWI-Prolog using the **consult/1** predicate. This file defines a database of facts of the following format (NB. Anything following '%' is treated as a comment in Prolog):
 
     % movie(M,Y) <- movie M came out in year Y
     movie(american_beauty, 1999).
