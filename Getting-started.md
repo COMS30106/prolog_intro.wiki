@@ -17,16 +17,19 @@ SWI-Prolog starts up as follows:
 '**?-**' is the Prolog prompt at which you can type a query, ended by a period. Prolog programs should be stored in a file and then read into the Prolog interpreter, by means of the query **?-consult(file).** (which can be abbreviated **?-\[file\].**). The default extension of a SWI-Prolog file is **.pl**, so the query **?-consult(file).** will either load **file** or **file.pl**. If your filename contains non-alphanumeric characters you should use single quotes (e.g. **?-consult('file.txt').** or **?-\['file.txt'\].**).
 
 ## Some other useful commands from **pl** ##
-The following command terms can be typed into the **pl** command line shell.
+The following command terms can be typed at the **pl** prompt `?-`.
 
 ### `?-consult(user).` or `?-[user].` ###
 Type straight into the database. Type &lt;Ctrl-d&gt; to stop. This is only useful for trying things out quickly; consulting a file is the normal way to edit a Prolog program.
+
+### `?-consult(mycode).` or `?-[mycode].` or `?-consult('mycode.pl').` ###
+Load the Prolog program in `mycode.pl` into the Prolog database.
 
 ### `?-listing.` ###
 Display a listing of the current contents of the Prolog database.
 
 ### `?-make.` ###
-Look for changes in file dates of the consulted Prolog program (or programs) and reconsult them if changes have occurred.
+Look for changes in time stamps of the consulted Prolog program (or programs) and reconsult them if changes have occurred.
 
 ### `?-help(Topic).` ###
 Display manual at the specified topic. e.g. `help(bagof).`
