@@ -1,4 +1,4 @@
-2. [Home](https://github.com/COMS30106/prolog_intro/wiki)
+1. [Home](https://github.com/COMS30106/prolog_intro/wiki)
 1. [Getting started](https://github.com/COMS30106/prolog_intro/wiki/Getting-started)
 6. [SWISH](https://github.com/COMS30106/prolog_intro/wiki/SWISH)
 4. [Graphviz](https://github.com/COMS30106/prolog_intro/wiki/Graphviz)
