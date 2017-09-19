@@ -9,6 +9,13 @@ To run `SWISH` on the lab machines you can execute the `swish` command.
 Alternatively, you can first go to `cd /opt/swish/` and then run `swipl run.pl`.  
 Both these approaches should start a SWISH server, so now you can open your favourite web browser and go to [`http://localhost:3050/`](http://localhost:3050/).
 
+If you want to create your own notebooks you need to copy the `/opt/swish` directory into your home and run it from there:
+```
+cp -r /opt/swish ~/
+cd ~/swish
+swipl run.pl
+```
+
 SWISH examples and help are available through its interface.
 
 ### Using `SWISH` on your own computer ###
