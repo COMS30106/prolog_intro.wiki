@@ -1,17 +1,16 @@
 # Finding your way around SWI-Prolog #
 ## Getting started ##
-Log on to a (Linux) lab machine and start up SWI-Prolog with the command **swipl**. (The location of the most recent swipl binary is `/lib64/swipl-7.2.3/bin/x86_64-linux/swipl` but it's linked to `/bin/swipl`)
+Log on to a (Linux) lab machine and start up SWI-Prolog with the command **swipl**. (The location of the most recent swipl binary is `/lib64/swipl-7.4.1/bin/x86_64-linux/swipl` but it's linked to `/bin/swipl`)
 
-SWI-Prolog starts up as follows:
-
-    Welcome to SWI-Prolog (Multi-threaded, 64 bits, Version 7.2.3)
-    Copyright (c) 1990-2015 University of Amsterdam, VU Amsterdam
-    SWI-Prolog comes with ABSOLUTELY NO WARRANTY. This is free software,
-    and you are welcome to redistribute it under certain conditions.
-    Please visit http://www.swi-prolog.org for details.
-
-    For help, use ?- help(Topic). or ?- apropos(Word).
-
+    SWI-Prolog starts up as follows:
+    
+    Welcome to SWI-Prolog (threaded, 64 bits, version 7.4.1)
+    SWI-Prolog comes with ABSOLUTELY NO WARRANTY. This is free software.
+    Please run ?- license. for legal details.
+    
+    For online help and background, visit http://www.swi-prolog.org
+    For built-in help, use ?- help(Topic). or ?- apropos(Word).
+    
     ?-
 
 '**?-**' is the Prolog prompt at which you can type a query, ended by a period. Prolog programs should be stored in a file and then read into the Prolog interpreter, by means of the query **?-consult(file).** (which can be abbreviated **?-\[file\].**). The default extension of a SWI-Prolog file is **.pl**, so the query **?-consult(file).** will either load **file** or **file.pl**. If your filename contains non-alphanumeric characters you should use single quotes (e.g. **?-consult('file.txt').** or **?-\['file.txt'\].**).
