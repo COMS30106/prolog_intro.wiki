@@ -1,10 +1,10 @@
 # Finding your way around SWI-Prolog #
 ## Getting started ##
-Log on to a (Linux) lab machine and start up SWI-Prolog with the command **swipl**. (The location of the most recent swipl binary is `/lib64/swipl-7.4.1/bin/x86_64-linux/swipl` but it's linked to `/bin/swipl`)
+Log on to a (Linux) lab machine and start up SWI-Prolog with the command **swipl**. (The location of the most recent swipl binary is `/lib64/swipl-7.4.2/bin/x86_64-linux/swipl` but it's linked to `/bin/swipl`)
 
     SWI-Prolog starts up as follows:
     
-    Welcome to SWI-Prolog (threaded, 64 bits, version 7.4.1)
+    Welcome to SWI-Prolog (threaded, 64 bits, version 7.4.2)
     SWI-Prolog comes with ABSOLUTELY NO WARRANTY. This is free software.
     Please run ?- license. for legal details.
     
