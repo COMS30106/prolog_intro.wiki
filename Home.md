@@ -34,6 +34,6 @@ Prolog scripts and SWISH notebooks used in this introduction can be found [here]
 * plain Prolog
     * [graphviz.pl](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/graphviz.pl)
     * [graphviz_swish.pl](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/graphviz_swish.pl)
-    * [movies.pl](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/movies.pl)
+    * [ailp_movies.pl](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/ailp_movies.pl)
     * [student_of.pl](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/student_of.pl)
     * [self_study_answers.pl](https://raw.githubusercontent.com/COMS30106/prolog_intro/master/self_study_answers.pl)
