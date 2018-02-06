@@ -20,11 +20,11 @@ The code distributed with the [Simply Logical](http://simply-logical.space) book
 * [hanoi.pl](https://raw.githubusercontent.com/COMS30106/simply-logical_programs/master/hanoi.pl)
 
 Demo Prolog files used during the lectures are available [here](https://github.com/COMS30106/prolog_scripts). The following Prolog scripts are available:
-* [Eliza.pl](https://raw.githubusercontent.com/COMS30106/prolog_scripts/master/Eliza.pl)
-* [lecture2.pl](https://raw.githubusercontent.com/COMS30106/prolog_scripts/master/lecture2.pl)
-* [nl_shell2.pl](https://raw.githubusercontent.com/COMS30106/prolog_scripts/master/nl_shell2.pl)
-* [path.pl](https://raw.githubusercontent.com/COMS30106/prolog_scripts/master/path.pl)
-* [wp.pl](https://raw.githubusercontent.com/COMS30106/prolog_scripts/master/wp.pl)
+* [Eliza.pl](https://raw.githubusercontent.com/COMS30106/prolog_scripts/master/other/Eliza.pl)
+* [lecture2.pl](https://raw.githubusercontent.com/COMS30106/prolog_scripts/master/other/lecture2.pl)
+* [nl_shell2.pl](https://raw.githubusercontent.com/COMS30106/prolog_scripts/master/other/nl_shell2.pl)
+* [path.pl](https://raw.githubusercontent.com/COMS30106/prolog_scripts/master/other/path.pl)
+* [wp.pl](https://raw.githubusercontent.com/COMS30106/prolog_scripts/master/other/wp.pl)
 
 Prolog scripts and SWISH notebooks used in this introduction can be found [here](https://github.com/COMS30106/prolog_intro), these are:
 * SWISH notebooks
