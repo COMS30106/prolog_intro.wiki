@@ -14,7 +14,7 @@ To run `SWISH` on the lab machines:
 SWISH examples and help are available through its interface.
 
 ### Using `SWISH` on your own computer ###
-You can also use SWISH on your own machine. For that you need version 7.6.4 (stable) or 7.7.7 (devel) of SWI-Prolog and our version of [SWISH](https://www.cs.bris.ac.uk/Teaching/Resources/COMS30106/swish.zip). (It may throw some warnings and errors but should work just fine.)
+You can also use SWISH on your own machine. For that you need version 7.6.4 (stable) or 7.7.7 (devel) of SWI-Prolog and our version of [SWISH](https://github.com/COMS30106/prolog_intro/swish.zip). (It may throw some warnings and errors but should work just fine.)
 
 ## Using the course examples ##
 If you want to use external code with SWISH the easiest way is to put it in the `examples` directory located in the SWISH root (e.g. `~/swish/examples`). 
